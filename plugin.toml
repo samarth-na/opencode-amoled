@@ -1,0 +1,6 @@
+#:schema ../node_modules/@opencode/plugin/gui-experimental/plugin.schema.json
+id = "opencode-amoled"
+name = "OpenCode AMOLED"
+version = "1.0.0"
+contract = "1.23"
+description = "OpenCode default colors with AMOLED black-to-gray backgrounds for OpenCode Desktop."

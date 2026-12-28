@@ -1,0 +1,36 @@
+{
+  "name": "opencode-amoled",
+  "version": "1.0.0",
+  "description": "OpenCode Desktop theme: OpenCode default foreground and accent colors with the AMOLED black-to-gray background hierarchy.",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "opencode-theme",
+    "theme",
+    "amoled",
+    "desktop"
+  ],
+  "license": "MIT",
+  "exports": {
+    "./gui-experimental": "./plugin.toml"
+  },
+  "files": [
+    "plugin.toml",
+    "init.js",
+    "themes/opencode-amoled.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "homepage": "https://github.com/samarth-na/opencode-amoled",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/samarth-na/opencode-amoled.git"
+  },
+  "bugs": {
+    "url": "https://github.com/samarth-na/opencode-amoled/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}
